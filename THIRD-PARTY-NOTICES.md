@@ -52,13 +52,15 @@ Music Tag Auditor はバックアップ作成時に、アプリ無しでタグ�
 
 ## 4. ビルド・テストでのみ使う（配布物には含まれない）
 
-| コンポーネント | バージョン | ライセンス | 著作権表示 | 入手先 |
-|---|---|---|---|---|
-| xunit | 2.9.3 | Apache-2.0 | Copyright (C) .NET Foundation | https://github.com/xunit/xunit |
-| xunit.runner.visualstudio | 4.0.1 | Apache-2.0 | Copyright (C) .NET Foundation | https://github.com/xunit/visualstudio.xunit |
-| coverlet.collector | 10.1.0 | MIT | tonerdo（coverlet contributors） | https://github.com/coverlet-coverage/coverlet |
-| Microsoft.NET.Test.Sdk | 18.12.0 | MIT | © Microsoft Corporation. All rights reserved. | https://github.com/microsoft/vstest |
-| z440.atl.core | 7.20.1 | MIT | Zeugma440 | https://github.com/Zeugma440/atldotnet |
+配布物に含まれないので版数は載せない。正確な版は各プロジェクトの `.csproj` を参照。ここに書き写していた頃は、Dependabot の更新のたびに本ファイルも直す必要があり、直し忘れると版数だけが古くなった。
+
+| コンポーネント | ライセンス | 著作権表示 | 入手先 |
+|---|---|---|---|
+| xunit | Apache-2.0 | Copyright (C) .NET Foundation | https://github.com/xunit/xunit |
+| xunit.runner.visualstudio | Apache-2.0 | Copyright (C) .NET Foundation | https://github.com/xunit/visualstudio.xunit |
+| coverlet.collector | MIT | tonerdo（coverlet contributors） | https://github.com/coverlet-coverage/coverlet |
+| Microsoft.NET.Test.Sdk | MIT | © Microsoft Corporation. All rights reserved. | https://github.com/microsoft/vstest |
+| z440.atl.core | MIT | Zeugma440 | https://github.com/Zeugma440/atldotnet |
 
 `z440.atl.core` はタグ入出力ライブラリ選定の検証ツール `tools/TagIoProbe`（[ADR-0001](docs/adr/0001-tag-io-library.md)）でのみ使う。アプリケーション本体は参照していない。
 
