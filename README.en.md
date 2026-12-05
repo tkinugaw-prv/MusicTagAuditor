@@ -29,12 +29,14 @@ Main features:
 |---|---|
 | Runtime | .NET 10 (LTS; GA 2025-11-11, supported until 2028-11-14) |
 | UI | WPF (`net10.0-windows`) with MVVM |
-| MVVM | CommunityToolkit.Mvvm 8.4.2 |
-| DI | Microsoft.Extensions.DependencyInjection 10.0.15 |
-| Tag I/O | TagLibSharp 2.3.0 plus a purpose-built MP4 atom reader ([ADR-0001](docs/adr/0001-tag-io-library.md)) |
-| Logging | Serilog 4.4.0 with Serilog.Sinks.File 7.0.0 |
-| Policy viewer | Markdig 1.6.0 (renders `docs/TAGGING_POLICY.md` in the app) |
-| Tests | xUnit 2.9.3 with coverlet.collector 10.1.0 |
+| MVVM | CommunityToolkit.Mvvm |
+| DI | Microsoft.Extensions.DependencyInjection |
+| Tag I/O | TagLibSharp plus a purpose-built MP4 atom reader ([ADR-0001](docs/adr/0001-tag-io-library.md)) |
+| Logging | Serilog with Serilog.Sinks.File |
+| Policy viewer | Markdig (renders `docs/TAGGING_POLICY.md` in the app) |
+| Tests | xUnit with coverlet.collector |
+
+Library versions are intentionally not listed here. See each project's `.csproj` for the exact versions, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the versions shipped in the release binaries.
 
 The UI shares its design tokens with the sibling project [MusicFolderTimeFitter](https://github.com/tkinugaw-prv/MusicFolderTimeFitter).
 

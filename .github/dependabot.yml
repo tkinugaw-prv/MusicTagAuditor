@@ -21,6 +21,10 @@ version: 2
 updates:
   # ---- NuGet -------------------------------------------------------------
   # ルートから再帰的に走査するので、src/ と tests/ の csproj がすべて対象になる。
+  #
+  # Dependabot は文書を書き換えない。配布物に同梱される依存（src/ の参照）が
+  # 上がったときだけ、THIRD-PARTY-NOTICES.md 1 章の版数を同じ PR で直す。
+  # README とテスト・ツール用の依存は版数を書かない方針にしたので、直す箇所は無い。
   - package-ecosystem: "nuget"
     directory: "/"
     schedule:
