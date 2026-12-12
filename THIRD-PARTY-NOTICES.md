@@ -13,8 +13,8 @@ Music Tag Auditor 本体は MIT License（[LICENSE](LICENSE)）で提供する�
 | コンポーネント | バージョン | ライセンス | 著作権表示 | 入手先 |
 |---|---|---|---|---|
 | TagLibSharp | 2.3.0 | **LGPL-2.1-only**（付録 C） | Copyright (c) 2006-2007 Brian Nickel. Copyright (c) 2009-2020 Other contributors | https://github.com/mono/taglib-sharp |
-| Serilog | 4.4.0 | Apache-2.0（付録 B） | Copyright © Serilog Contributors | https://github.com/serilog/serilog |
-| Serilog.Sinks.File | 7.0.0 | Apache-2.0（付録 B） | Serilog Contributors | https://github.com/serilog/serilog-sinks-file |
+| Serilog | 4.4.2 | Apache-2.0（付録 B） | Copyright © Serilog Contributors | https://github.com/serilog/serilog |
+| Serilog.Sinks.File | 8.0.0 | Apache-2.0（付録 B） | Serilog Contributors | https://github.com/serilog/serilog/tree/main/src/Serilog.Sinks.File |
 | Markdig | 1.6.0 | BSD-2-Clause（付録 D） | Copyright (c) 2016-2026, Alexandre Mutel | https://github.com/xoofx/markdig |
 | CommunityToolkit.Mvvm | 8.4.2 | MIT（付録 A） | (c) .NET Foundation and Contributors. All rights reserved. | https://github.com/CommunityToolkit/dotnet |
 | Microsoft.Extensions.DependencyInjection | 10.0.15 | MIT（付録 A） | © Microsoft Corporation. All rights reserved. | https://github.com/dotnet/runtime |
