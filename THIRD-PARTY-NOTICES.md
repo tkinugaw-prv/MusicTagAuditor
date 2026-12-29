@@ -17,7 +17,7 @@ Music Tag Auditor 本体は MIT License（[LICENSE](LICENSE)）で提供する�
 | Serilog.Sinks.File | 8.0.0 | Apache-2.0（付録 B） | Serilog Contributors | https://github.com/serilog/serilog/tree/main/src/Serilog.Sinks.File |
 | Markdig | 1.6.0 | BSD-2-Clause（付録 D） | Copyright (c) 2016-2026, Alexandre Mutel | https://github.com/xoofx/markdig |
 | CommunityToolkit.Mvvm | 8.4.2 | MIT（付録 A） | (c) .NET Foundation and Contributors. All rights reserved. | https://github.com/CommunityToolkit/dotnet |
-| Microsoft.Extensions.DependencyInjection | 10.0.15 | MIT（付録 A） | © Microsoft Corporation. All rights reserved. | https://github.com/dotnet/runtime |
+| Microsoft.Extensions.DependencyInjection | 10.0.16 | MIT（付録 A） | © Microsoft Corporation. All rights reserved. | https://github.com/dotnet/runtime |
 | .NET ランタイム / WPF<br>（自己完結型 exe のみ） | 10.0 | MIT（付録 A） | © Microsoft Corporation. All rights reserved. | https://github.com/dotnet/runtime<br>https://github.com/dotnet/wpf |
 
 `MusicTagAuditor-<tag>-win-x64-fdd.exe`（フレームワーク依存型）には .NET ランタイムは含まれない。実行環境に別途インストールされたランタイムを使う。
