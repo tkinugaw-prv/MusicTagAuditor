@@ -29,12 +29,14 @@
 |---|---|
 | ランタイム | .NET 10（LTS。GA 2025-11-11 / サポート期限 2028-11-14） |
 | UI | WPF（`net10.0-windows`）+ MVVM |
-| MVVM | CommunityToolkit.Mvvm 8.4.2 |
-| DI | Microsoft.Extensions.DependencyInjection 10.0.14 |
-| タグ入出力 | TagLibSharp 2.3.0 + 自前の MP4 atom リーダー（[ADR-0001](docs/adr/0001-tag-io-library.md)） |
-| ログ | Serilog 4.4.0 + Serilog.Sinks.File 7.0.0 |
-| 原則の表示 | Markdig 1.5.1（`docs/TAGGING_POLICY.md` を画面で読むため） |
-| テスト | xUnit 2.9.3 + coverlet.collector 10.1.0 |
+| MVVM | CommunityToolkit.Mvvm |
+| DI | Microsoft.Extensions.DependencyInjection |
+| タグ入出力 | TagLibSharp + 自前の MP4 atom リーダー（[ADR-0001](docs/adr/0001-tag-io-library.md)） |
+| ログ | Serilog + Serilog.Sinks.File |
+| 原則の表示 | Markdig（`docs/TAGGING_POLICY.md` を画面で読むため） |
+| テスト | xUnit + coverlet.collector |
+
+ライブラリの版数はここに書かない。正確な版は各プロジェクトの `.csproj` を、配布物に同梱される版は [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) を参照。Dependabot の更新のたびに書き写すと、片方だけ古くなる。
 
 .NET 8 / .NET 9 は 2026-11-10 にサポート終了のため採用しない。
 
@@ -112,7 +114,7 @@ git push origin v1.0.0
 
 ### 依存関係の更新
 
-NuGet パッケージと GitHub Actions のバージョン更新は Dependabot が毎週 PR にする（[設定](.github/dependabot.yml)）。宛先は既定ブランチの `develop`。minor / patch はまとめ、major は 1 件ずつ出す。
+NuGet パッケージと GitHub Actions のバージョン更新は Dependabot が毎週 PR にする（[設定](.github/dependabot.yml)）。宛先は既定ブランチの `develop`。minor / patch はまとめ、major は 1 件ずつ出す。サプライチェーン攻撃に備えて、公開から 7 日未満の版は拾わない（脆弱性修正のセキュリティ更新は対象外で、すぐ出る）。
 
 ワークフローの Action はコミット SHA で固定しているが、Dependabot は SHA と末尾のバージョンコメントの両方を書き換えるため、固定方針は崩れない。
 
