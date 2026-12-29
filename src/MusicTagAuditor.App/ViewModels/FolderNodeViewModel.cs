@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using System.IO;
 using CommunityToolkit.Mvvm.ComponentModel;
+using MusicTagAuditor.App.Interop;
 
 namespace MusicTagAuditor.App.ViewModels;
 
@@ -122,12 +123,20 @@ public sealed partial class FolderNodeViewModel(string name, string relativePath
     }
 
     /// <summary>
-    /// 子ノードを名前順に並べ替える。走査順に依存しない表示にするため。
+    /// 子ノードをエクスプローラーと同じ名前順に並べ替える。
+    ///
+    /// ツリーはエクスプローラーと見比べながら使う。文字列比較だと番号が 1, 10, 4 の順になり、
+    /// 同じフォルダを目で探し直すことになる。比較で同順になる名前は序数で決め、
+    /// 走査順に依存しない表示にする。
     /// </summary>
     private static void SortRecursively(FolderNodeViewModel node)
     {
         List<FolderNodeViewModel> sorted =
-            [.. node.Children.OrderBy(child => child.Name, StringComparer.CurrentCulture)];
+        [
+            .. node.Children
+                .OrderBy(child => child.Name, ExplorerNameComparer.Instance)
+                .ThenBy(child => child.Name, StringComparer.Ordinal),
+        ];
 
         node.Children.Clear();
 
